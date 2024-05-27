@@ -21,8 +21,8 @@ https://github.com/parineh/RADAR/assets/88362316/1ee65bb6-8c96-4e81-bcb7-a165049
 Also, sample photos of the over-speeding vehicles is shown below:
 
 ![2013-08-19-17-14-58_54Kmh-X=368-Y=296](https://github.com/parineh/RADAR/assets/88362316/b8e510b0-3c73-40cf-a88e-af92d8fd63b9)
-![2013-08-21-13-24-28_47K
 ![2013-08-21-16-01-13_42Kmh_X=247,Y=69](https://github.com/parineh/RADAR/assets/88362316/47bf2656-ebee-4567-b2d9-1e5fddd76d75)
 mh_X=245,Y=52](https://github.com/parineh/RADAR/assets/88362316/9a5150f6-9e78-46aa-a249-ca6b3b070026)
+
 
 This advanced integration of UMMR radar and image processing within ITS enhances the effectiveness of speed monitoring and enforcement, ultimately contributing to safer and more efficient traffic management.
