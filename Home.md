@@ -20,7 +20,7 @@ https://github.com/parineh/RADAR/assets/88362316/1ee65bb6-8c96-4e81-bcb7-a165049
 
 Also, sample photos of the over-speeding vehicles is shown below:
 
-![2013-08-19-17-14-58_54Kmh-X=368-Y=296](https://github.com/parineh/RADAR/assets/88362316/b8e510b0-3c73-40cf-a88e-af92d8fd63b9)
+![2013-08-21-16-03-31_44Kmh_X=209,Y=43](https://github.com/parineh/RADAR/assets/88362316/e84d2966-cbaa-4f29-b71d-46d8bc2f5aed)
 
 ![2013-08-21-16-01-34_36Kmh_X=225,Y=10](https://github.com/parineh/RADAR/assets/88362316/9f846512-cb7d-40fe-bbdb-8ce80d0c7194)
 
