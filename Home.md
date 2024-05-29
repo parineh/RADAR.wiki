@@ -8,8 +8,8 @@ Project Overview: Speed Detection Using UMMR Radar and Image Processing
 This project employs Ultra-Wideband Millimeter Radar (UMMR) and advanced image processing techniques to accurately detect vehicle speeds and extract license plate numbers. The integration of radar technology with image processing provides a robust solution for monitoring and enforcing speed limits in real-time.
 System Components and Functionality
 
-    UMMR Radar: The radar system measures the speed of passing vehicles with high precision. UMMR technology offers excellent accuracy and reliability, making it ideal for traffic enforcement applications.
-    Image Processing: The system uses sophisticated image processing algorithms to capture and analyze images of vehicles. When a vehicle is detected speeding, the system captures an image and extracts the license plate number for record-keeping and enforcement purposes.
+- UMMR Radar: The radar system measures the speed of passing vehicles with high precision. UMMR technology offers excellent accuracy and reliability, making it ideal for traffic enforcement applications.
+- Image Processing: The system uses sophisticated image processing algorithms to capture and analyze images of vehicles. When a vehicle is detected speeding, the system captures an image and extracts the license plate number for record-keeping and enforcement purposes.
 
 Mapping Radar Data to Real-World Coordinates
 
